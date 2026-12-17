@@ -78,7 +78,41 @@ Personalmente, lo que más me interesa de esta hibridación es que recupera el c
 
 ## Re-descubriendo la hibridación. Caso 2: Just Dance 2026
 
----
+### Qué es y cómo funciona
+
+Desde su aparición en 2009, la saga de videojuegos *Just Dance* propone al jugador imitar las coreografías de los bailarines que aparecen en pantalla, obteniendo una puntuación en función de la precisión de sus movimientos.
+
+En las primeras versiones del videojuego, el reconocimiento de estos movimientos dependía de los dispositivos y sistemas de captura disponibles en cada consola. En *Just Dance 2026 Edition*, lanzado en 2025, se incorpora oficialmente la función Mando-cámara, que permite utilizar la cámara del teléfono móvil para reconocer los movimientos del cuerpo completo sin necesidad de sujetar un mando.
+
+Según explica Ubisoft, el software emplea un modelo de aprendizaje profundo que estima los movimientos del jugador mediante una representación tridimensional de su esqueleto. Posteriormente, un algoritmo compara estos datos con los movimientos del bailarín de referencia y genera una puntuación.
+
+### Medios y técnicas que incorpora
+
+En este caso podemos identificar elementos procedentes de diferentes medios y disciplinas artísticas:
+
+- **Danza:** aporta la expresión corporal, las coreografías y las secuencias de movimientos.
+- **Música:** establece el ritmo y la organización temporal del baile.
+- **Videoclip musical:** aporta su lenguaje audiovisual, la puesta en escena, el vestuario, la iluminación y los efectos visuales.
+- **Videojuego:** incorpora objetivos, recompensas, puntuaciones y mecanismos de interacción.
+
+A estos medios se suman diferentes técnicas informáticas que, siguiendo la clasificación de Manovich, podemos distinguir en:
+
+- **Técnicas específicas del medio:** el reconocimiento de la postura corporal mediante visión artificial, la representación tridimensional del esqueleto y la comparación de los movimientos del jugador con los de la coreografía.
+- **Técnicas independientes del medio:** la búsqueda, selección y organización de contenidos, así como la transmisión de datos entre dispositivos.
+
+### Análisis de la hibridación
+
+Si observamos un videoclip musical, podemos imitar los movimientos de los bailarines, pero nuestras acciones no tienen ninguna repercusión sobre el contenido audiovisual. En *Just Dance*, en cambio, el software establece una relación entre lo que sucede dentro y fuera de la pantalla.
+
+Siguiendo las estrategias de hibridación que propone Manovich, podemos identificar una **combinación de tipos de medios**, en la que confluyen los lenguajes de la danza, el videoclip y el videojuego, pero también una **combinación de distintas técnicas de interfaz**, especialmente con la incorporación del Mando-cámara.
+
+El cuerpo del jugador se convierte en un mecanismo de interacción con el software. Esta transformación guarda cierta relación con *Interactive Generative Stage*, uno de los casos analizados por Manovich, en el que los movimientos de los intérpretes intervienen en la transformación de una escenografía virtual.
+
+También encontramos una nueva forma de representar informáticamente el movimiento corporal. Las posiciones, distancias y ángulos de las articulaciones constituyen datos sobre los que operan los algoritmos.
+
+La estética del videojuego también refleja esta hibridez. Los elementos visuales propios de los videoclips se integran con pictogramas que anticipan los movimientos, indicadores de precisión y puntuaciones que informan al jugador sobre su actuación.
+
+Personalmente, me resulta interesante cómo una disciplina artística como la danza adquiere nuevas propiedades al incorporarse al entorno informático. El espectador se convierte en participante activo del contenido audiovisual. También me lleva a reflexionar sobre cómo el software transforma una actividad expresiva en una actividad cuantificable, cuya valoración depende de los criterios establecidos por un algoritmo.
 
 ## Conclusiones
 
