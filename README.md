@@ -7,7 +7,6 @@ Asignatura: Cultura digital
 
 Fecha: Diciembre de 2026
 
-![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
 
 ## Índice
 
@@ -44,7 +43,38 @@ Para comprender mejor estas diferencias, analizaré dos casos contemporáneos pe
 
 ## Re-descubriendo la hibridación. Caso 1: Netflix Party Games – Pictionary: Game Night
 
----
+### Qué es y cómo funciona
+
+En octubre de 2025, Netflix anunció la incorporación de los *Party Games* a su plataforma, una selección de videojuegos destinados a jugar con amigos y familiares utilizando la televisión y los teléfonos móviles.
+
+Entre ellos encontramos *Pictionary: Game Night*, una adaptación del conocido juego de mesa en el que los participantes deben adivinar una palabra o acción a partir del dibujo realizado por otro jugador. En esta versión, los participantes conectan sus teléfonos móviles al videojuego y utilizan la pantalla táctil como superficie de dibujo. Los trazos aparecen en tiempo real en la televisión, donde el resto de los jugadores puede visualizarlos. Por su parte, el software se encarga de gestionar el desarrollo de la partida.
+
+### Medios y técnicas que incorpora
+
+En este videojuego podemos identificar elementos procedentes de diferentes medios:
+
+- **Juego de mesa:** conserva las reglas, los turnos y la competición del Pictionary tradicional.
+- **Dibujo:** mantiene la representación gráfica de conceptos mediante trazos a mano alzada.
+- **Televisión:** proporciona una superficie de visualización compartida entre los participantes.
+- **Videojuego:** incorpora la automatización de las mecánicas de juego y la respuesta del sistema a las acciones de los jugadores.
+
+A estos medios se suman diferentes técnicas informáticas que, siguiendo la clasificación de Manovich, podemos distinguir en:
+
+- **Técnicas específicas del medio:** la generación, modificación y representación de trazos gráficos mediante gestos sobre la pantalla táctil.
+- **Técnicas independientes del medio:** la transmisión y sincronización de datos entre dispositivos, así como la selección y eliminación de elementos, puesto que son operaciones que pueden aplicarse a diferentes tipos de medios.
+
+### Análisis de la hibridación
+
+Aunque inicialmente podríamos considerar este caso como una remediación del juego de mesa tradicional, resulta interesante analizar cómo se modifican las funciones de los medios que intervienen. La televisión deja de utilizarse exclusivamente para consumir contenidos audiovisuales y pasa a mostrar contenidos generados por los propios jugadores, mientras que el teléfono móvil adquiere simultáneamente las funciones de una herramienta de dibujo y de un mando de videojuego.
+
+De las estrategias de hibridación que identifica Manovich en el capítulo 3 de *El software toma el mando*, considero que predomina la **combinación de distintas técnicas de interfaz**. Las operaciones propias de un programa de dibujo digital se incorporan a la interfaz de un videojuego y se vinculan directamente con sus mecánicas. Dibujar no es solamente una actividad creativa, sino también una acción necesaria para avanzar en la partida.
+
+En este caso, la hibridación se manifiesta principalmente en las nuevas formas de interacción, puesto que el formato de representación del dibujo sigue siendo bidimensional. Lo que cambia es la manera de producirlo, transmitirlo y compartirlo.
+
+
+Respecto a su estética, el videojuego combina la espontaneidad del dibujo a mano alzada con elementos gráficos propios de las interfaces de los videojuegos, como los indicadores de tiempo y las puntuaciones.
+
+Personalmente, lo que más me interesa de esta hibridación es que recupera el componente social del juego de mesa mediante dispositivos que habitualmente utilizamos de manera individual. En lugar de sustituir la interacción entre personas, el software actúa como intermediario, reorganizando las funciones de los medios para generar una experiencia de entretenimiento.
 
 ## Re-descubriendo la hibridación. Caso 2: Just Dance 2026
 
