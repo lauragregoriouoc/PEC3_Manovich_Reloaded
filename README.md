@@ -128,12 +128,47 @@ Personalmente, me resulta interesante cómo una disciplina artística como la da
 
 ## Conclusiones
 
----
+Tras analizar ambos casos, considero que una de las principales aportaciones de Manovich es que nos invita a observar los medios digitales más allá de los contenidos que presentan. Para comprender su evolución, también debemos prestar atención a las técnicas que utilizan, las relaciones que establecen entre ellas y las posibilidades de interacción que ofrecen.
+
+Tanto *Pictionary: Game Night* como *Just Dance 2026* parten de actividades que existían antes de su incorporación al entorno informático: dibujar, jugar en grupo y bailar. Sin embargo, el software permite recombinar estas prácticas con técnicas procedentes de otros medios y generar experiencias diferentes.
+
+Mientras que en Pictionary la hibridación transforma principalmente las formas de creación, visualización e interacción con el dibujo, en Just Dance también permite traducir los movimientos corporales a una representación informática que puede ser analizada y evaluada.
+
+Me resulta especialmente interesante que, en ambos casos, el teléfono móvil adquiere funciones diferentes a las que solemos asociarle. En uno se convierte en una superficie de dibujo conectada a la televisión y, en el otro, en una herramienta de reconocimiento corporal.
+
+Estos ejemplos me han permitido comprender que la hibridación no consiste necesariamente en inventar medios completamente nuevos, sino que también puede surgir de establecer nuevas relaciones entre las propiedades y técnicas de los que ya existen. Como plantea Manovich, esta capacidad de recombinación constituye uno de los principales mecanismos de evolución de los medios contemporáneos.
 
 ## Referencias y bibliografía
 
----
+### Bibliografía
+
+- Manovich, L. (2013). *El software toma el mando*.
+  Editorial UOC.
+
+- Bolter, J. D. y Grusin, R. (1999).
+  *Remediation: Understanding New Media*. MIT Press.
+
+### Webgrafía
+
+- Netflix (2025). [Level Up Your Holidays With Party
+  Games Coming to Netflix on TV](https://about.netflix.com/en/news/level-up-your-holidays-with-party-games-coming-to-netflix-on-tv).
+
+- Netflix. [Netflix TV Party Games: Everything You
+  Need to Know](https://www.netflix.com/tudum/articles/netflix-party-games-play-on-tv).
+
+- Netflix. [Pictionary: Game Night – Game Support](https://help.netflix.com/en/node/485833267901029).
+
+- Ubisoft (2025). [Revolutionising Motion Gaming:
+  The Camera Controller Feature](https://www.ubisoft.com/en-us/game/just-dance/2026/news-updates/2UBGhF4xWMLAVVFMmTCWwn/revolutionising-motion-gaming-the-camera-controller-feature).
+
+- Ubisoft (2025). [Versión 26.0.0 – Notas del parche](https://www.ubisoft.com/es-es/game/just-dance/2026/news-updates/JTL6zf3EIXDXHd5Y25eX5/version-2600-patch-notes).
 
 ## Licencia
 
-Licencia: Material Creative Commons desarrollado bajo licencia CC BY-SA 4.0.
+Este ensayo se publica bajo una licencia
+[Creative Commons Reconocimiento-CompartirIgual
+4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+
+Las imágenes de terceros pertenecen a sus 
+respectivos titulares y quedan excluidos
+de la licencia de este ensayo.
