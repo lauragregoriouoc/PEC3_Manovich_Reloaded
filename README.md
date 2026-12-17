@@ -49,8 +49,7 @@ En octubre de 2025, Netflix anunció la incorporación de los *Party Games* a su
 
 Entre ellos encontramos *Pictionary: Game Night*, una adaptación del conocido juego de mesa en el que los participantes deben adivinar una palabra o acción a partir del dibujo realizado por otro jugador. En esta versión, los participantes conectan sus teléfonos móviles al videojuego y utilizan la pantalla táctil como superficie de dibujo. Los trazos aparecen en tiempo real en la televisión, donde el resto de los jugadores puede visualizarlos. Por su parte, el software se encarga de gestionar el desarrollo de la partida.
 
-![Funcionamiento de Pictionary: Game Night](images/pictionary-gameplay.jpg)
-
+![Funcionamiento de Pictionary: Game Night](images/pictionary-gameplay.webp)
 *Figura 1. Visualización simultánea del dibujo en el móvil y la televisión. Fuente: [Netflix (2025)](https://about.netflix.com/en/news/level-up-your-holidays-with-party-games-coming-to-netflix-on-tv).*
 
 ### Medios y técnicas que incorpora
@@ -79,7 +78,6 @@ En este caso, la hibridación se manifiesta principalmente en las nuevas formas 
 Respecto a su estética, el videojuego combina la espontaneidad del dibujo a mano alzada con elementos gráficos propios de las interfaces de los videojuegos, como los indicadores de tiempo y las puntuaciones.
 
 ![Interfaz de Pictionary: Game Night](images/pictionary-interfaz.jpg)
-
 *Figura 2. Interfaz de *Pictionary: Game Night*, con elementos gráficos propios del videojuego, como indicadores de tiempo y puntuaciones. Fuente: [Netflix Tudum (2025)](https://www.netflix.com/tudum/articles/netflix-party-games-play-on-tv).*
 
 Personalmente, lo que más me interesa de esta hibridación es que recupera el componente social del juego de mesa mediante dispositivos que habitualmente utilizamos de manera individual. En lugar de sustituir la interacción entre personas, el software actúa como intermediario, reorganizando las funciones de los medios para generar una experiencia de entretenimiento.
@@ -95,7 +93,6 @@ En las primeras versiones del videojuego, el reconocimiento de estos movimientos
 Según explica Ubisoft, el software emplea un modelo de aprendizaje profundo que estima los movimientos del jugador mediante una representación tridimensional de su esqueleto. Posteriormente, un algoritmo compara estos datos con los movimientos del bailarín de referencia y genera una puntuación.
 
 ![Función Mando-cámara de Just Dance 2026](images/just-dance-mando-camara.jpg)
-
 *Figura 3. Funcionamiento de la tecnología de reconocimiento corporal mediante la cámara del móvil. Fuente: [Ubisoft (2025)](https://www.ubisoft.com/en-us/game/just-dance/2026/news-updates/2UBGhF4xWMLAVVFMmTCWwn/revolutionising-motion-gaming-the-camera-controller-feature).*
 
 ### Medios y técnicas que incorpora
@@ -125,7 +122,6 @@ También encontramos una nueva forma de representar informáticamente el movimie
 La estética del videojuego también refleja esta hibridez. Los elementos visuales propios de los videoclips se integran con pictogramas que anticipan los movimientos, indicadores de precisión y puntuaciones que informan al jugador sobre su actuación.
 
 ![Interfaz de Just Dance 2026](images/just-dance-gameplay.jpg)
-
 *Figura 4. Integración del lenguaje audiovisual del videoclip y los elementos gráficos del videojuego. Fuente: [Ubisoft](https://www.ubisoft.com/es-es/game/just-dance/2026).*
 
 Personalmente, me resulta interesante cómo una disciplina artística como la danza adquiere nuevas propiedades al incorporarse al entorno informático. El espectador se convierte en participante activo del contenido audiovisual. También me lleva a reflexionar sobre cómo el software transforma una actividad expresiva en una actividad cuantificable, cuya valoración depende de los criterios establecidos por un algoritmo.
